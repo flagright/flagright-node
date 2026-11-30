@@ -5,7 +5,7 @@
 import * as serializers from "../index";
 import * as Flagright from "../../api/index";
 import * as core from "../../core";
-import { Transaction } from "./Transaction";
+import { TransactionWithStatus } from "./TransactionWithStatus";
 import { RuleAction } from "./RuleAction";
 import { TransactionRiskScoringResult } from "./TransactionRiskScoringResult";
 import { ExecutedRulesResult } from "./ExecutedRulesResult";
@@ -16,8 +16,8 @@ export const TransactionEventMonitoringResult: core.serialization.ObjectSchema<
     Flagright.TransactionEventMonitoringResult
 > = core.serialization.object({
     eventId: core.serialization.string(),
-    transaction: Transaction,
-    status: RuleAction.optional(),
+    transaction: TransactionWithStatus,
+    status: RuleAction,
     riskScoreDetails: TransactionRiskScoringResult.optional(),
     executedRules: core.serialization.list(ExecutedRulesResult),
     hitRules: core.serialization.list(HitRulesDetails),
@@ -26,8 +26,8 @@ export const TransactionEventMonitoringResult: core.serialization.ObjectSchema<
 export declare namespace TransactionEventMonitoringResult {
     export interface Raw {
         eventId: string;
-        transaction: Transaction.Raw;
-        status?: RuleAction.Raw | null;
+        transaction: TransactionWithStatus.Raw;
+        status: RuleAction.Raw;
         riskScoreDetails?: TransactionRiskScoringResult.Raw | null;
         executedRules: ExecutedRulesResult.Raw[];
         hitRules: HitRulesDetails.Raw[];
