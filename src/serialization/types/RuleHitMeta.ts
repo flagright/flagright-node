@@ -8,6 +8,7 @@ import * as core from "../../core";
 import { RuleHitDirection } from "./RuleHitDirection";
 import { FalsePositiveDetails } from "./FalsePositiveDetails";
 import { SanctionsDetails } from "./SanctionsDetails";
+import { ListItem } from "./ListItem";
 
 export const RuleHitMeta: core.serialization.ObjectSchema<serializers.RuleHitMeta.Raw, Flagright.RuleHitMeta> =
     core.serialization.object({
@@ -15,6 +16,10 @@ export const RuleHitMeta: core.serialization.ObjectSchema<serializers.RuleHitMet
         falsePositiveDetails: FalsePositiveDetails.optional(),
         sanctionsDetails: core.serialization.list(SanctionsDetails).optional(),
         isOngoingScreeningHit: core.serialization.boolean().optional(),
+        matched314AListItems: core.serialization.property(
+            "matched314aListItems",
+            core.serialization.record(core.serialization.string(), ListItem).optional(),
+        ),
     });
 
 export declare namespace RuleHitMeta {
@@ -23,5 +28,6 @@ export declare namespace RuleHitMeta {
         falsePositiveDetails?: FalsePositiveDetails.Raw | null;
         sanctionsDetails?: SanctionsDetails.Raw[] | null;
         isOngoingScreeningHit?: boolean | null;
+        matched314aListItems?: Record<string, ListItem.Raw> | null;
     }
 }

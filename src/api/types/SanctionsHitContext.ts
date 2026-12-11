@@ -15,4 +15,12 @@ export interface SanctionsHitContext {
     yearOfBirth?: number;
     searchTerm?: string;
     paymentMethodId?: string;
+    /** ID (userId) of the shareholder the hit was raised on. Set only for hits on person shareholders (name, alias or address) that have a userId. */
+    shareholderId?: string;
+    /** ID (userId) of the director the hit was raised on. Set only for hits on directors (person or company; name, alias or address) that have a userId. */
+    directorId?: string;
+    /** ID (userId) of the associated party the hit was raised on. Set only for hits on associated parties (person or company; name, alias or address) that have a userId. */
+    associatedPartyId?: string;
+    /** ID (userId) of the business partner the hit was raised on. Set only for hits on business partners (name, alias or address) that have a userId. */
+    businessPartnerId?: string;
 }

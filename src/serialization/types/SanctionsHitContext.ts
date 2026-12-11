@@ -22,6 +22,10 @@ export const SanctionsHitContext: core.serialization.ObjectSchema<
     yearOfBirth: core.serialization.number().optional(),
     searchTerm: core.serialization.string().optional(),
     paymentMethodId: core.serialization.string().optional(),
+    shareholderId: core.serialization.string().optional(),
+    directorId: core.serialization.string().optional(),
+    associatedPartyId: core.serialization.string().optional(),
+    businessPartnerId: core.serialization.string().optional(),
 });
 
 export declare namespace SanctionsHitContext {
@@ -36,5 +40,9 @@ export declare namespace SanctionsHitContext {
         yearOfBirth?: number | null;
         searchTerm?: string | null;
         paymentMethodId?: string | null;
+        shareholderId?: string | null;
+        directorId?: string | null;
+        associatedPartyId?: string | null;
+        businessPartnerId?: string | null;
     }
 }

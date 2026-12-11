@@ -14,5 +14,7 @@ export interface LegalEntityWithRole {
     /** Additional information that can be added via tags */
     tags?: Flagright.Tag[];
     pepStatus?: Flagright.PepStatus[];
+    /** Unique user ID for the legal entity. Use it to identify a shareholder, director, associated party or business partner that is a company */
+    userId?: string;
     role: string;
 }

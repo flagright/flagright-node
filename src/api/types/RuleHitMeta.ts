@@ -12,4 +12,5 @@ export interface RuleHitMeta {
     falsePositiveDetails?: Flagright.FalsePositiveDetails;
     sanctionsDetails?: Flagright.SanctionsDetails[];
     isOngoingScreeningHit?: boolean;
+    matched314AListItems?: Record<string, Flagright.ListItem>;
 }

@@ -25,6 +25,7 @@ export const LegalEntityWithRole: core.serialization.ObjectSchema<
     contactDetails: ContactDetails.optional(),
     tags: core.serialization.list(Tag).optional(),
     pepStatus: core.serialization.list(PepStatus).optional(),
+    userId: core.serialization.string().optional(),
     role: core.serialization.string(),
 });
 
@@ -38,6 +39,7 @@ export declare namespace LegalEntityWithRole {
         contactDetails?: ContactDetails.Raw | null;
         tags?: Tag.Raw[] | null;
         pepStatus?: PepStatus.Raw[] | null;
+        userId?: string | null;
         role: string;
     }
 }
