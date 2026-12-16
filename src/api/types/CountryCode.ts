@@ -277,7 +277,11 @@ export type CountryCode =
     | "XW"
     | "XY"
     | "XZ"
-    | "N/A";
+    | "N/A"
+    | "XXA"
+    | "XXB"
+    | "XXC"
+    | "XXX";
 export const CountryCode = {
     Af: "AF",
     Al: "AL",
@@ -554,4 +558,8 @@ export const CountryCode = {
     Xy: "XY",
     Xz: "XZ",
     NotApplicable: "N/A",
+    Xxa: "XXA",
+    Xxb: "XXB",
+    Xxc: "XXC",
+    Xxx: "XXX",
 } as const;

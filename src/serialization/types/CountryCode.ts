@@ -283,6 +283,10 @@ export const CountryCode: core.serialization.Schema<serializers.CountryCode.Raw,
         "XY",
         "XZ",
         "N/A",
+        "XXA",
+        "XXB",
+        "XXC",
+        "XXX",
     ]);
 
 export declare namespace CountryCode {
@@ -561,5 +565,9 @@ export declare namespace CountryCode {
         | "XW"
         | "XY"
         | "XZ"
-        | "N/A";
+        | "N/A"
+        | "XXA"
+        | "XXB"
+        | "XXC"
+        | "XXX";
 }
