@@ -88,8 +88,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -222,8 +222,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -347,8 +347,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -480,8 +480,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -567,6 +567,16 @@ export class Batch {
     }
 
     /**
+     * ### Failure reason codes
+     *
+     * A user that fails validation is not created. It is returned in `failedRecords` with one of these `reasonCode` values. The checks run in this order and the first failure is returned:
+     *
+     * * `DUPLICATE_ID_IN_BATCH`: The same `userId` appears more than once in the batch.
+     * * `ID_ALREADY_EXISTS`: A user with this `userId` already exists. Use a user event to update it.
+     * * `RELATED_ID_NOT_FOUND`: `linkedEntities.parentUserId` refers to a user that does not exist.
+     * * `ATTACHMENT_NOT_FOUND`: An attachment on the user could not be found.
+     * * `INVALID_TRANSACTION_LIMITS`: A minimum transaction limit is greater than its maximum limit.
+     *
      * @param {Flagright.UserBatchRequest} request
      * @param {Batch.RequestOptions} requestOptions - Request-specific configuration.
      *
@@ -620,8 +630,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -754,8 +764,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -841,6 +851,16 @@ export class Batch {
     }
 
     /**
+     * ### Failure reason codes
+     *
+     * A user that fails validation is not created. It is returned in `failedRecords` with one of these `reasonCode` values. The checks run in this order and the first failure is returned:
+     *
+     * * `DUPLICATE_ID_IN_BATCH`: The same `userId` appears more than once in the batch.
+     * * `ID_ALREADY_EXISTS`: A user with this `userId` already exists. Use a user event to update it.
+     * * `RELATED_ID_NOT_FOUND`: `linkedEntities.parentUserId` refers to a user that does not exist.
+     * * `ATTACHMENT_NOT_FOUND`: An attachment on the user could not be found.
+     * * `INVALID_TRANSACTION_LIMITS`: A minimum transaction limit is greater than its maximum limit.
+     *
      * @param {Flagright.BusinessBatchRequest} request
      * @param {Batch.RequestOptions} requestOptions - Request-specific configuration.
      *
@@ -902,8 +922,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -1036,8 +1056,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -1123,6 +1143,15 @@ export class Batch {
     }
 
     /**
+     * ### Failure reason codes
+     *
+     * A user event that fails validation is not applied. It is returned in `failedRecords` with one of these `reasonCode` values. The checks run in this order and the first failure is returned:
+     *
+     * * `ID_NOT_FOUND`: No user exists with the event's `userId`.
+     * * `RELATED_ID_NOT_FOUND`: The updated `linkedEntities.parentUserId` refers to a user that does not exist.
+     * * `ATTACHMENT_NOT_FOUND`: An attachment on the event could not be found.
+     * * `INVALID_TRANSACTION_LIMITS`: After the event, a minimum transaction limit of the user would be greater than its maximum limit.
+     *
      * @param {Flagright.ConsumerUserEventBatchRequest} request
      * @param {Batch.RequestOptions} requestOptions - Request-specific configuration.
      *
@@ -1176,8 +1205,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -1312,8 +1341,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -1399,6 +1428,15 @@ export class Batch {
     }
 
     /**
+     * ### Failure reason codes
+     *
+     * A user event that fails validation is not applied. It is returned in `failedRecords` with one of these `reasonCode` values. The checks run in this order and the first failure is returned:
+     *
+     * * `ID_NOT_FOUND`: No user exists with the event's `userId`.
+     * * `RELATED_ID_NOT_FOUND`: The updated `linkedEntities.parentUserId` refers to a user that does not exist.
+     * * `ATTACHMENT_NOT_FOUND`: An attachment on the event could not be found.
+     * * `INVALID_TRANSACTION_LIMITS`: After the event, a minimum transaction limit of the user would be greater than its maximum limit.
+     *
      * @param {Flagright.BusinessUserEventBatchRequest} request
      * @param {Batch.RequestOptions} requestOptions - Request-specific configuration.
      *
@@ -1452,8 +1490,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),
@@ -1588,8 +1626,8 @@ export class Batch {
             headers: {
                 "X-Fern-Language": "JavaScript",
                 "X-Fern-SDK-Name": "flagright",
-                "X-Fern-SDK-Version": "1.8.84",
-                "User-Agent": "flagright/1.8.84",
+                "X-Fern-SDK-Version": "1.8.85",
+                "User-Agent": "flagright/1.8.85",
                 "X-Fern-Runtime": core.RUNTIME.type,
                 "X-Fern-Runtime-Version": core.RUNTIME.version,
                 ...(await this._getCustomAuthorizationHeaders()),

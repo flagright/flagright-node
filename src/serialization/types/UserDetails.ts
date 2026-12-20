@@ -5,7 +5,7 @@
 import * as serializers from "../index";
 import * as Flagright from "../../api/index";
 import * as core from "../../core";
-import { ConsumerName } from "./ConsumerName";
+import { ConsumerNameOne } from "./ConsumerNameOne";
 import { CountryCode } from "./CountryCode";
 import { Gender } from "./Gender";
 import { MaritalStatus } from "./MaritalStatus";
@@ -13,7 +13,7 @@ import { PlaceOfBirth } from "./PlaceOfBirth";
 
 export const UserDetails: core.serialization.ObjectSchema<serializers.UserDetails.Raw, Flagright.UserDetails> =
     core.serialization.object({
-        name: ConsumerName.optional(),
+        name: ConsumerNameOne.optional(),
         dateOfBirth: core.serialization.string().optional(),
         userCategory: core.serialization.string().optional(),
         countryOfResidence: CountryCode.optional(),
@@ -29,7 +29,7 @@ export const UserDetails: core.serialization.ObjectSchema<serializers.UserDetail
 
 export declare namespace UserDetails {
     export interface Raw {
-        name?: ConsumerName.Raw | null;
+        name?: (ConsumerNameOne.Raw | undefined) | null;
         dateOfBirth?: string | null;
         userCategory?: string | null;
         countryOfResidence?: CountryCode.Raw | null;

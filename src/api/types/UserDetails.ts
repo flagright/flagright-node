@@ -8,7 +8,7 @@ import * as Flagright from "../index";
  * Model for consumer user personal details
  */
 export interface UserDetails {
-    name?: Flagright.ConsumerName;
+    name?: Flagright.ConsumerNameOne | undefined;
     /** Date of birth of the user (YYYY-MM-DD) */
     dateOfBirth?: string;
     /** Internal category of the user */

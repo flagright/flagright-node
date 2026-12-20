@@ -18,7 +18,7 @@ export interface CardDetails {
     transactionReferenceField?: string;
     /** Whether 3ds was successfully enforced for the transaction */
     "3DsDone"?: boolean;
-    nameOnCard?: Flagright.ConsumerName;
+    nameOnCard?: Flagright.ConsumerNameOne | undefined;
     cardExpiry?: Flagright.CardExpiry;
     posDetails?: Flagright.PosDetails;
     /** Last 4 digits of Card */

@@ -6,7 +6,7 @@ import * as serializers from "../index";
 import * as Flagright from "../../api/index";
 import * as core from "../../core";
 import { CounterpartyType } from "./CounterpartyType";
-import { ConsumerName } from "./ConsumerName";
+import { ConsumerNameOne } from "./ConsumerNameOne";
 import { EmailId } from "./EmailId";
 import { Tag } from "./Tag";
 import { Address } from "./Address";
@@ -16,7 +16,7 @@ export const NppDetails: core.serialization.ObjectSchema<serializers.NppDetails.
     core.serialization.object({
         counterpartyType: CounterpartyType.optional(),
         accountNumber: core.serialization.string().optional(),
-        name: ConsumerName.optional(),
+        name: ConsumerNameOne.optional(),
         emailId: EmailId.optional(),
         contactNumber: core.serialization.string().optional(),
         bsb: core.serialization.string().optional(),
@@ -42,7 +42,7 @@ export declare namespace NppDetails {
     export interface Raw {
         counterpartyType?: CounterpartyType.Raw | null;
         accountNumber?: string | null;
-        name?: ConsumerName.Raw | null;
+        name?: (ConsumerNameOne.Raw | undefined) | null;
         emailId?: EmailId.Raw | null;
         contactNumber?: string | null;
         bsb?: string | null;

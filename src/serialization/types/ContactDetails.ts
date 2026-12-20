@@ -6,7 +6,7 @@ import * as serializers from "../index";
 import * as Flagright from "../../api/index";
 import * as core from "../../core";
 import { Address } from "./Address";
-import { ConsumerName } from "./ConsumerName";
+import { ConsumerNameOne } from "./ConsumerNameOne";
 import { Tag } from "./Tag";
 
 export const ContactDetails: core.serialization.ObjectSchema<serializers.ContactDetails.Raw, Flagright.ContactDetails> =
@@ -16,7 +16,7 @@ export const ContactDetails: core.serialization.ObjectSchema<serializers.Contact
         faxNumbers: core.serialization.list(core.serialization.string()).optional(),
         websites: core.serialization.list(core.serialization.string()).optional(),
         addresses: core.serialization.list(Address).optional(),
-        name: ConsumerName.optional(),
+        name: ConsumerNameOne.optional(),
         tags: core.serialization.list(Tag).optional(),
     });
 
@@ -27,7 +27,7 @@ export declare namespace ContactDetails {
         faxNumbers?: string[] | null;
         websites?: string[] | null;
         addresses?: Address.Raw[] | null;
-        name?: ConsumerName.Raw | null;
+        name?: (ConsumerNameOne.Raw | undefined) | null;
         tags?: Tag.Raw[] | null;
     }
 }

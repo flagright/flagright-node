@@ -9,7 +9,7 @@ import { CounterpartyType } from "./CounterpartyType";
 import { EmailId } from "./EmailId";
 import { CardStatus } from "./CardStatus";
 import { CountryCode } from "./CountryCode";
-import { ConsumerName } from "./ConsumerName";
+import { ConsumerNameOne } from "./ConsumerNameOne";
 import { CardExpiry } from "./CardExpiry";
 import { PosDetails } from "./PosDetails";
 import { CardBrand } from "./CardBrand";
@@ -30,7 +30,7 @@ export const CardDetails: core.serialization.ObjectSchema<serializers.CardDetail
         cardIssuedCountry: CountryCode.optional(),
         transactionReferenceField: core.serialization.string().optional(),
         "3DsDone": core.serialization.property("3dsDone", core.serialization.boolean().optional()),
-        nameOnCard: ConsumerName.optional(),
+        nameOnCard: ConsumerNameOne.optional(),
         cardExpiry: CardExpiry.optional(),
         posDetails: PosDetails.optional(),
         cardLast4Digits: core.serialization.string().optional(),
@@ -62,7 +62,7 @@ export declare namespace CardDetails {
         cardIssuedCountry?: CountryCode.Raw | null;
         transactionReferenceField?: string | null;
         "3dsDone"?: boolean | null;
-        nameOnCard?: ConsumerName.Raw | null;
+        nameOnCard?: (ConsumerNameOne.Raw | undefined) | null;
         cardExpiry?: CardExpiry.Raw | null;
         posDetails?: PosDetails.Raw | null;
         cardLast4Digits?: string | null;

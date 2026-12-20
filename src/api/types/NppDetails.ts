@@ -11,7 +11,7 @@ export interface NppDetails {
     counterpartyType?: Flagright.CounterpartyType;
     /** Account number */
     accountNumber?: string;
-    name?: Flagright.ConsumerName;
+    name?: Flagright.ConsumerNameOne | undefined;
     emailId?: Flagright.EmailId;
     /** Contact number */
     contactNumber?: string;

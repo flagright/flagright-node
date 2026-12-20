@@ -19,7 +19,7 @@ export interface LegalDocument {
     documentIssuedCountry?: Flagright.CountryCode;
     /** Additional information that can be added via tags */
     tags?: Flagright.Tag[];
-    nameOnDocument?: Flagright.ConsumerName;
+    nameOnDocument?: Flagright.ConsumerNameOne | undefined;
     /** State or province that issued the user's identity document */
     documentIssuedState?: string;
 }

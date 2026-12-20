@@ -15,9 +15,9 @@ import * as Flagright from "../../../../index";
  *             createdTimestamp: 1641654664000,
  *             userDetails: {
  *                 name: {
- *                     firstName: "Baran",
- *                     middleName: "Realblood",
- *                     lastName: "Ozkan"
+ *                     "firstName": "Baran",
+ *                     "middleName": "Realblood",
+ *                     "lastName": "Ozkan"
  *                 },
  *                 dateOfBirth: "1991-01-01",
  *                 countryOfResidence: "US",

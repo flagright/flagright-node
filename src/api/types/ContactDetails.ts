@@ -18,7 +18,7 @@ export interface ContactDetails {
     websites?: string[];
     /** Address(es) of the company */
     addresses?: Flagright.Address[];
-    name?: Flagright.ConsumerName;
+    name?: Flagright.ConsumerNameOne | undefined;
     /** Additional information that can be added via tags */
     tags?: Flagright.Tag[];
 }

@@ -65,7 +65,7 @@ export * from "./ExecutedRulesResult";
 export * from "./HitRulesDetails";
 export * from "./FailedRulesResult";
 export * from "./RuleFailureException";
-export * from "./ConsumerName";
+export * from "./ConsumerNameOne";
 export * from "./TransactionAmountDetails";
 export * from "./Amount";
 export * from "./OriginFundsInfo";

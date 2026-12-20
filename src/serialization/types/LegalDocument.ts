@@ -7,7 +7,7 @@ import * as Flagright from "../../api/index";
 import * as core from "../../core";
 import { CountryCode } from "./CountryCode";
 import { Tag } from "./Tag";
-import { ConsumerName } from "./ConsumerName";
+import { ConsumerNameOne } from "./ConsumerNameOne";
 
 export const LegalDocument: core.serialization.ObjectSchema<serializers.LegalDocument.Raw, Flagright.LegalDocument> =
     core.serialization.object({
@@ -17,7 +17,7 @@ export const LegalDocument: core.serialization.ObjectSchema<serializers.LegalDoc
         documentExpirationDate: core.serialization.number().optional(),
         documentIssuedCountry: CountryCode.optional(),
         tags: core.serialization.list(Tag).optional(),
-        nameOnDocument: ConsumerName.optional(),
+        nameOnDocument: ConsumerNameOne.optional(),
         documentIssuedState: core.serialization.string().optional(),
     });
 
@@ -29,7 +29,7 @@ export declare namespace LegalDocument {
         documentExpirationDate?: number | null;
         documentIssuedCountry?: CountryCode.Raw | null;
         tags?: Tag.Raw[] | null;
-        nameOnDocument?: ConsumerName.Raw | null;
+        nameOnDocument?: (ConsumerNameOne.Raw | undefined) | null;
         documentIssuedState?: string | null;
     }
 }
